@@ -1,0 +1,24 @@
+[
+  {
+    "title" : "BMW M4",
+    "image" : "images/bmw1.jpg",
+    "desc" : "ini adalah sebuah mobile bmw hitam di dekat kontainer"
+  },
+  {
+    "title" : "BMW M4 ke 2",
+    "image" : "images/bmw2.jpg",
+    "desc" : "ini adalah sebuah mobile bmw hitam di tempat terang "
+  },{
+  "title" : "BMW M4 ke 3",
+  "image" : "images/bmw3.jpg",
+  "desc" : "ini adalah sebuah mobile bmw berwarna merah"
+},{
+  "title" : "BMW M4 ke 4",
+  "image" : "images/bmw4.jpg",
+  "desc" : "ini adalah sebuah mobile bmw hitam yg mewah"
+},{
+  "title" : "BMW M4 ke 5",
+  "image" : "images/bmw5.jpg",
+  "desc" : "ini adalah sebuah mobile bmw berwarna putih"
+}
+]
