@@ -5,9 +5,11 @@ import 'package:tes/models/model_users.dart';
 import 'package:tes/models/model_berita.dart';
 
 class ApiService {
-  static const String urlGetBerita = "http://10.20.27.68/berita_api/getBerita.php";
-
+  static const String urlGetBerita = "http://10.20.31.40/berita_api/getBerita.php";
   static const String urlPhotos ="https://jsonplaceholder.typicode.com/photos";
+  //
+  static const String urlRegister = "http://10.20.31.40/berita_api/register.php";
+  static const String urlLogin = "http://10.20.31.40/berita_api/login.php";
 
   static Future<List<ModelPhotos>> fetchDataPhotos() async{
     final response = await http.get(Uri.parse(urlPhotos));

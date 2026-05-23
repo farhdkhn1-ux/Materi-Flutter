@@ -166,7 +166,7 @@ class _PageListBeritaState extends State<PageListBerita> {
                   topRight: Radius.circular(10),
                 ),
                 child: Image.network(
-                  "http://10.20.27.68/berita_api/gambar/${berita.gambarBerita}",
+                  "http://10.20.31.40/berita_api/gambar/${berita.gambarBerita}",
                   webHtmlElementStrategy: WebHtmlElementStrategy.prefer,
                   height: 200,
                   width: double.infinity,
